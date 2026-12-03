@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Space Impact · KAPLAY · Códigos&amp;Projetos</title>
+  <style>
+    html, body {
+      margin: 0;
+      height: 100%;
+      overflow: hidden;
+      background: #1F2326;
+      font-family: "IBM Plex Mono", ui-monospace, monospace;
+    }
+    .barra {
+      position: fixed;
+      left: 50%;
+      bottom: 12px;
+      transform: translateX(-50%);
+      z-index: 10;
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      padding: 7px 14px;
+      border-radius: 999px;
+      background: rgba(31, 35, 38, 0.84);
+      border: 1px solid #3A4045;
+      color: #A9A69F;
+      font-size: 13px;
+      white-space: nowrap;
+      user-select: none;
+    }
+    .barra kbd {
+      padding: 1px 6px;
+      border-radius: 5px;
+      background: #2A2F33;
+      border: 1px solid #3A4045;
+      color: #EFEAE1;
+      font: inherit;
+    }
+    .barra button, .barra a {
+      background: none;
+      border: 0;
+      padding: 0;
+      color: #9DB0A0;
+      font: inherit;
+      cursor: pointer;
+      text-decoration: none;
+    }
+    .barra button:hover, .barra a:hover { color: #EFEAE1; }
+  </style>
+  <script type="importmap">
+    { "imports": { "kaplay": "./kaplay.mjs" } }
+  </script>
+</head>
+<body>
+  <div class="barra" role="region" aria-label="Controles do jogo">
+    <span><kbd>↑↓←→</kbd> mover</span>
+    <span><kbd>Espaço</kbd> tiro</span>
+    <span><kbd>X</kbd> míssil</span>
+    <button type="button" onclick="location.reload()">reiniciar</button>
+    <a href="main.js" target="_blank" rel="noopener">main.js</a>
+  </div>
+  <script type="module" src="./main.js"></script>
+</body>
+</html>
